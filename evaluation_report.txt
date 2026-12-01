@@ -1,0 +1,38 @@
+Model    : CalibratedLinearSVC(C=1.5) + TfidfVectorizer(ngram_range=(1, 2), sublinear_tf=True)
+Accuracy : 0.7692
+Precision: 0.7971 (weighted)
+Recall   : 0.7692 (weighted)
+F1-score : 0.7684 (weighted)
+
+                       precision    recall  f1-score   support
+
+       account_issues       1.00      0.80      0.89         5
+     customer_support       0.60      0.60      0.60         5
+      damaged_product       1.00      0.60      0.75         5
+     delivery_enquiry       0.50      0.60      0.55         5
+    emi_and_pay_later       0.67      0.80      0.73         5
+             feedback       1.00      1.00      1.00         5
+gift_cards_and_wallet       1.00      0.60      0.75         5
+              goodbye       0.67      0.80      0.73         5
+             greeting       1.00      0.80      0.89         5
+installation_and_demo       0.57      0.80      0.67         5
+      invoice_and_gst       0.83      1.00      0.91         5
+         login_signup       0.75      0.60      0.67         5
+   membership_loyalty       0.71      1.00      0.83         5
+missing_or_wrong_item       0.62      1.00      0.77         5
+     offers_discounts       0.40      0.40      0.40         5
+   order_cancellation       1.00      1.00      1.00         5
+       order_tracking       0.75      0.60      0.67         5
+      payment_failure       0.67      0.80      0.73         5
+      payment_methods       0.67      0.40      0.50         5
+ product_availability       0.71      1.00      0.83         5
+  product_replacement       0.80      0.80      0.80         5
+       product_return       1.00      1.00      1.00         5
+        refund_status       0.80      0.80      0.80         5
+   service_and_repair       1.00      0.60      0.75         5
+            thank_you       1.00      0.80      0.89         5
+       warranty_claim       1.00      0.80      0.89         5
+
+             accuracy                           0.77       130
+            macro avg       0.80      0.77      0.77       130
+         weighted avg       0.80      0.77      0.77       130

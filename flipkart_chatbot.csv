@@ -1,0 +1,651 @@
+message,intent,response
+How do I get restock alerts?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Can someone else receive the package for me?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+How do I book installation?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Thank you,thank_you,You're welcome! Is there anything else I can help you with?
+Can I cancel one item from my order?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Wrong model of earphones was sent,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Can I pay with net banking?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+I returned the product last week but still no refund,refund_status,You can check your refund status in the My Orders section.
+I am not receiving the login OTP,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Give me the customer support phone number,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Wallet money not showing at checkout,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+How do I raise a ticket?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Unable to access my account after changing phone,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+The product I got is broken,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Can I cancel a gift card purchase?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+How do I verify my email address?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+How do I sign in using OTP?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Can I pre-order an out of stock item?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Order cancellation request,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Greetings,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Thanks for your time,thank_you,You're welcome! Is there anything else I can help you with?
+I ordered the wrong size and need to cancel it,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+"My speaker is in warranty, how do I get it fixed?",warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+"I placed an order by mistake, please cancel it",order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Download order receipt,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Only 1 unit delivered out of 2 ordered,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Do you accept credit cards?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Please assign an agent to my case,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+What rewards can I get with SuperCoins?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+"My order has not arrived yet, where is it?",order_tracking,You can check your order status in the My Orders section.
+Product stopped working and looks damaged,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Cancel order please,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+My wallet payment did not work,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Screen of my new tablet is cracked,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+How does No-Cost EMI work?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+What time will my parcel arrive?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+"My blender stopped working, I need a replacement",product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Missing freebie from my order,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Can I choose a delivery slot?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+The payment page is stuck,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+The OTP did not arrive so my payment failed,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Login page is not opening,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+I got a soap bar instead of a phone,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+The mobile I received is damaged,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+When is the demo scheduled?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Hey there,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Where can I rate my experience?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Do you offer free shipping coupons?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+"My issue is still not resolved, I need more help",customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Arrange a setup visit for my appliance,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Check pincode serviceability for this item,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+"The headphones arrived with scratches, I want to return them",product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Mirror inside the kit is cracked,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+"Alright, I will leave now",goodbye,Thank you for visiting. Have a great day!
+What is the current status of my order?,order_tracking,You can check your order status in the My Orders section.
+Thank you so much for your help,thank_you,You're welcome! Is there anything else I can help you with?
+Can I pay using UPI?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+No one came for my TV wall mounting,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Where can I find my tracking number?,order_tracking,You can check your order status in the My Orders section.
+Where can I find coupons for my order?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+"The shirt does not fit me, I want to send it back",product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Cancel or change installation date,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Can I exchange my item for a different size?,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Good night,goodbye,Thank you for visiting. Have a great day!
+How do I check my installation status?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+How do I claim warranty on my product?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+"My laptop fan is noisy, need servicing",service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+How to activate Flipkart Pay Later?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Payment error while placing the order,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Damaged parcel received today,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Cancel the phone I ordered yesterday,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+I appreciate the assistance,thank_you,You're welcome! Is there anything else I can help you with?
+Please locate my order,order_tracking,You can check your order status in the My Orders section.
+"My AC is not cooling properly, need service",service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Do you ship to remote villages?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Which city is my package in now?,order_tracking,You can check your order status in the My Orders section.
+Is delivery available in my area?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+"Ok that's all from my side, bye",goodbye,Thank you for visiting. Have a great day!
+Hi there,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Why did my Plus membership end?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Can I add my GSTIN to an order?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Can I transfer wallet balance to my bank?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Raise a repair ticket,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Does No-Cost EMI have hidden charges?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Okay bye then,goodbye,Thank you for visiting. Have a great day!
+How do I request a repair?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Please arrange a pickup for my return,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+When is the next big sale?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Any special price on mobiles right now?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+My gift card PIN is not working,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+How do I request an exchange?,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+How many days will the money take to reach my account?,refund_status,You can check your refund status in the My Orders section.
+How can I follow my order journey?,order_tracking,You can check your order status in the My Orders section.
+How do I login?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Does this order include free installation?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+How can I stop my order from being delivered?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+When will the new model be available?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Thanks a ton,thank_you,You're welcome! Is there anything else I can help you with?
+The discount was not applied at checkout,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Please check if my refund was initiated,refund_status,You can check your refund status in the My Orders section.
+Can I change the billing name on my invoice?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+I need an exchange for the wrong color I received,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Hey buddy,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Replacement request for my damaged package,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+My money has not come back yet,refund_status,You can check your refund status in the My Orders section.
+Bye for now,goodbye,Thank you for visiting. Have a great day!
+Product went out of stock in my cart,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Can I return my order after delivery?,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Box was crushed and item is dented,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+The payment timed out,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+How do I return an item?,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Wrong variant delivered,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+How long do I have to cancel an order?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+I want to compliment your delivery team,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Thanks for the quick response,thank_you,You're welcome! Is there anything else I can help you with?
+Where is the login button?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+When will the refund be credited to my account?,refund_status,You can check your refund status in the My Orders section.
+I changed my mind and want to cancel my order,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Do you deliver on Sundays?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+When do SuperCoins expire?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Thanks for helping me out,thank_you,You're welcome! Is there anything else I can help you with?
+"That helped, thank you very much",thank_you,You're welcome! Is there anything else I can help you with?
+Partial payment using gift card,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+"Refund is pending, please update me",refund_status,You can check your refund status in the My Orders section.
+Can the courier deliver to my office instead?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Received a ladies watch instead of mens,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+I want to give feedback,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+New account registration help,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+My profile details are not saving,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Where do I enter my gift voucher code?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+"Thank you, that was helpful",thank_you,You're welcome! Is there anything else I can help you with?
+Track my order please,order_tracking,You can check your order status in the My Orders section.
+Can I buy a phone on debit card EMI?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Where can I find the helpline number?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Schedule installation for my new TV,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+I want to speak with a manager,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+How to rate the delivery service?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Do I get free delivery with Plus?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Is installation free with this appliance?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Is there express delivery?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Please transfer me to an executive,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+"Gotta go, see you",goodbye,Thank you for visiting. Have a great day!
+"Great, thank you",thank_you,You're welcome! Is there anything else I can help you with?
+Are international cards accepted?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Gift card says already redeemed,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Need help setting up my smart TV,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Can I give a 5 star rating?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+"Bye bye, take care",goodbye,Thank you for visiting. Have a great day!
+Can I link another email to my profile?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Is size 9 available in black?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Please send me a new piece instead of the defective one,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+"The charger is not working, can you send another one?",product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+My card was declined,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Why is the delivery date pushed back?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Hello team,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Can I change my username?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+The furniture piece has a broken leg,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Thank you for the information,thank_you,You're welcome! Is there anything else I can help you with?
+Sold out item restock enquiry,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Many thanks,thank_you,You're welcome! Is there anything else I can help you with?
+Talk later,goodbye,Thank you for visiting. Have a great day!
+Is there a support team available at night?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Can I track my refund?,refund_status,You can check your refund status in the My Orders section.
+How long will it take to reach my home?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+I want to know where my shipment has reached,order_tracking,You can check your order status in the My Orders section.
+Please update me on my order progress,order_tracking,You can check your order status in the My Orders section.
+"Stop my order, I want to cancel",order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+My SuperCoins were not credited,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+When does my gift card expire?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+"I accidentally ordered twice, cancel one of them",order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Hello Flipkart,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Which banks support EMI?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Where can I get the tax invoice?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Can I use a gift card with Cash on Delivery?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+How long does installation take after delivery?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Are there any bank offers on credit cards?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Can I login without a password?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+I need the invoice for warranty claim,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Is Flipkart Plus free or paid?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+I am not happy with the product quality and want to return it,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Setup and demo not done yet,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+How to check gift card transaction history?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Accessories are missing from the kit,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+What is the return policy?,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Howdy,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+How do I change my registered phone number?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Please tell me how to sign in,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Are SuperCoins valid on all products?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+"My account is blocked, what should I do?",account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+How can I reset my password?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Take care,goodbye,Thank you for visiting. Have a great day!
+Any cashback offers on my bank card?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Tell me the refund timeline for my return,refund_status,You can check your refund status in the My Orders section.
+How can I save more on my purchase?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+I want to change my profile name,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+How to join Flipkart Plus membership?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+"My delivery is delayed, why?",delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Hiya,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+How to add money to Flipkart wallet?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Bye,goodbye,Thank you for visiting. Have a great day!
+"I am a new user, how do I sign up?",login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+When is the next flash sale stock?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+EMI discount offer details,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+How can I send back the item I bought?,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+I want to register a complaint about poor service,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Technician did not show up for demo,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Do you deliver to my pincode?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Is it possible to pay with a Visa card?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+I need to speak to a representative,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+"The package was damaged when it arrived, can I return it?",product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Is home repair service available?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Warranty claim process for laptops,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Can I transfer SuperCoins to a friend?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+How do I track my shipment?,order_tracking,You can check your order status in the My Orders section.
+Can I use a gift card to pay?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Why is one item missing from my combo?,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Is cash on delivery available?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Tell me about current deals,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+I got an error while paying for my order,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+I want to return a product,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+I ordered black shoes but got white,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+I want to give back the shoes I bought,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Sign in to my account,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+"Please withdraw my order, I do not need it",order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+The bottle leaked inside the package,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Much appreciated,thank_you,You're welcome! Is there anything else I can help you with?
+Tell me the ways I can pay,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Good day,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Installation request for my dishwasher,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Service center address for my phone,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Return request for my laptop,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Download GST invoice PDF,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Can I swap this product for another one?,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+When will this item be back in stock?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Item looks used and damaged,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Where is my parcel at the moment?,order_tracking,You can check your order status in the My Orders section.
+Hi,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Why is this product out of stock everywhere?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Are there any offers going on?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Request a mechanic for my appliance,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+How to submit a service rating?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+How do I report a damaged delivery?,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+See you later,goodbye,Thank you for visiting. Have a great day!
+Namaste,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Cancel my last order,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+"I received a different model, please send the correct one",product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+An item is missing from my parcel,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+My account got locked,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+How many days do I have to return a product?,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Are debit cards accepted?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+I want to talk to a human agent,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+I need help from a real person,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Hi support,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+The laptop lid is dented,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Tell me where I can leave feedback,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+When will the amount be credited back to me?,refund_status,You can check your refund status in the My Orders section.
+"Thanks, you solved my problem",thank_you,You're welcome! Is there anything else I can help you with?
+I ordered a hardcover book and got paperback,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Can I pay for an order using SuperCoins?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Technician visit for demo and setup,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Schedule a repair visit at home,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Is my item dispatched?,order_tracking,You can check your order status in the My Orders section.
+How do I get a voucher?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Do you offer no cost EMI?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Is this seller still selling this product?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Get business GST invoice,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Can I get the same product again as a replacement?,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+How to check my repair request status?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+How to use extended warranty?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Have a nice day,goodbye,Thank you for visiting. Have a great day!
+Where do I see my saved gift cards?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+How do I earn more SuperCoins?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Where can I redeem my SuperCoins?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+The seal on my parcel was tampered,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Invoice PDF is not downloading,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Check stock availability for this TV,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Where can I see my refund details?,refund_status,You can check your refund status in the My Orders section.
+How long does a product replacement take?,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Half of my grocery order is missing,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Bajaj Finserv EMI card not working,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+What are the available modes of payment?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Which cards support EMI?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+"Wonderful, thanks a bunch",thank_you,You're welcome! Is there anything else I can help you with?
+Available in another color?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Check my loyalty points balance,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+I want to know about my refund,refund_status,You can check your refund status in the My Orders section.
+How will I get my money back after the return?,refund_status,You can check your refund status in the My Orders section.
+Is this item in stock right now?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+"Hello, I need some help",greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+I paid but the status shows failed,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+I need a GST bill for my order,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Hey bot,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Where is my package?,order_tracking,You can check your order status in the My Orders section.
+Is my phone still under warranty?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+"Card payment unsuccessful, please help",payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+How long is the warranty period?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+How do I register on Flipkart?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+I want to deactivate my account,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Help me contact the support desk,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Why was my Pay Later account blocked?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+What is today's deal of the day?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Money got debited but the order was not placed,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+What is the status of my refund?,refund_status,You can check your refund status in the My Orders section.
+I received the wrong product,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+"I am not satisfied with the service, I want to complain",customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Is replacement available for my order?,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Product arrived with scratches and dents,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+"Unable to pay, the app shows an error",payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+"I no longer want the item I ordered, how do I cancel?",order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Glass jar came shattered in the box,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Delivery estimate for my pincode please,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+I want to file a complaint,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+"Hey, good morning",greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Help me log in to my profile,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+My coupon code is not working,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Steps to create an account,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Use wallet credits for my order,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Can I split the payment between two cards?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+I have some suggestions for Flipkart,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Monthly installment details,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Thanks a lot,thank_you,You're welcome! Is there anything else I can help you with?
+Start a return for my order,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Which cards can I use for payment?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Goodbye,goodbye,Thank you for visiting. Have a great day!
+Is there any extra charge for installation?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Can I send a suggestion to your team?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Email me the tax invoice for my laptop,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Guide me to login or signup,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Good evening,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+My order status is not updating,order_tracking,You can check your order status in the My Orders section.
+How to create a new account?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Stock status for this washing machine,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Claim warranty for a faulty charger,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Yo,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+How do I check the whereabouts of my package?,order_tracking,You can check your order status in the My Orders section.
+Why does it say currently unavailable?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+SuperCoins deducted after order cancellation,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Good morning,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Rate my recent purchase,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+I want to open a new Flipkart account,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Signing off now,goodbye,Thank you for visiting. Have a great day!
+What is the customer care email?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Book a demo for my new water purifier,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Can someone from support call me back?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Where can I register as a new customer?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+I forgot my password,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Can you tell me where my order is right now?,order_tracking,You can check your order status in the My Orders section.
+"Lost my gift card email, how to recover?",gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Do you have student discounts?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+I want to cancel my order,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+I want to update my email address,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Has my order been shipped yet?,order_tracking,You can check your order status in the My Orders section.
+"UPI payment failed, what should I do?",payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+How do I create a new account?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+My e-gift card has not been delivered,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+What payment methods do you accept?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Can I get a separate invoice per item?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+I want to schedule a maintenance service,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Can I pay using PhonePe?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+My invoice shows the wrong address,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+How to use SuperCoins for vouchers?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Notify me when this product is available,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Why is my Pay Later option disabled?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Will I get charged if I cancel my order?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Where do I write a product review?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Order not confirmed even though I paid,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Is there a feedback form?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Net banking transaction failed,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+See you next time,goodbye,Thank you for visiting. Have a great day!
+Which online payment options are there?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Book doorstep repair service,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+I want to log in to check my orders,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Reschedule my installation appointment,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+The transaction failed at checkout,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Is there a processing fee for EMI?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+My washing machine needs servicing,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+I can't log in to my account,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+How to claim GST input credit?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Check eligibility for No-Cost EMI,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+How do I get a replacement for a damaged item?,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+My power bank is under warranty and not charging,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+My order is not shipped yet and I want to cancel it,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Wrong color delivered for my order,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Is this phone available in my pincode?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+I want the same item in a different color,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Check warranty expiry date for my order,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Cardless EMI available or not?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Check gift voucher validity,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Will I get same day delivery?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+I want to share my thoughts on the service,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Can a technician fix my geyser?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Can you arrange servicing for my microwave?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Package came wet and damaged,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Hey,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+How to link Plus membership benefits?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Show me the shipping status of my purchase,order_tracking,You can check your order status in the My Orders section.
+The refunded amount is not showing in my bank,refund_status,You can check your refund status in the My Orders section.
+How can I apply a promo code?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Talk to you soon,goodbye,Thank you for visiting. Have a great day!
+Where do I find my order bill?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+"I bought extended warranty, how to use it?",warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+How to register with my mobile number?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Where is the cancel button for my order?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Please replace the item with a new one,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Need urgent appliance servicing,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Restock notification not received,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+When will the technician come for AC installation?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Is there a festive sale coming up?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Need an official receipt for reimbursement,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Is there a way to talk to someone directly?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+My payment failed but money was deducted,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+How do I use my reward points?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Early access to Big Billion Days with Plus,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+How to sign in with email?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Can I pay EMI using UPI?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+I need the tracking ID for my order,order_tracking,You can check your order status in the My Orders section.
+I have not received my refund yet,refund_status,You can check your refund status in the My Orders section.
+Where can I get my mixer repaired?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+I am leaving now,goodbye,Thank you for visiting. Have a great day!
+Do I have to pay in advance or can I pay later?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+I want to sign up,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Flipkart VIP membership details,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Refund not received for my cancelled order,refund_status,You can check your refund status in the My Orders section.
+Check my Flipkart wallet balance,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+I ordered 3 shirts but only got 2,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+How do I contact the authorized service center?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+What are the benefits of Flipkart Plus?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Is my refund on the way?,refund_status,You can check your refund status in the My Orders section.
+Refund went to wallet instead of bank,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Thank you for the quick help,thank_you,You're welcome! Is there anything else I can help you with?
+Thanks,thank_you,You're welcome! Is there anything else I can help you with?
+What documents are needed for warranty?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+I need a fresh unit as this one is defective,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Billing details on invoice,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Can I return an item that I have already opened?,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+"Still waiting for my refund, what is going on?",refund_status,You can check your refund status in the My Orders section.
+The app keeps logging me out,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Give feedback on app experience,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+My headphones stopped working within warranty,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+"The size is too small, how do I return it?",product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Where do I click to sign up?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+"Time to go, bye",goodbye,Thank you for visiting. Have a great day!
+Connect me to your support team,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+How can I reach the help centre?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+What deals are available today?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+I need a repair service for my appliance,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Exchange my jeans for a smaller size,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Do you support EMI options?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+What is the expected delivery date?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Can I choose the installation time slot?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+"Nice talking to you, goodbye",goodbye,Thank you for visiting. Have a great day!
+Login is not working on the website,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+"My TV screen has lines, need repair",service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Bill copy for my recent purchase,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Corner of the TV frame is chipped,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+I forgot to enter GST details at checkout,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Shoes have glue stains and torn sole,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+How to increase my Pay Later credit limit?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Can Flipkart help with my warranty claim?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+When will I receive my money back?,refund_status,You can check your refund status in the My Orders section.
+Where is the nearest service center?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Delivered size L instead of M,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Books arrived with torn pages,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+How soon can I get it if I order today?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Really grateful for your support,thank_you,You're welcome! Is there anything else I can help you with?
+Can I cancel my order before it ships?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+What is the delivery time for a bulky item like a fridge?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+How long does it take to get a refund?,refund_status,You can check your refund status in the My Orders section.
+SuperCoins history and statement,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+How to activate my warranty?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Is Google Pay accepted here?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+How to become a Plus Premium member?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+"My fridge was delivered, need demo",installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Why is gift card option greyed out?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+I want a replacement for my product,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Received a torn and damaged dress,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+How do I share my shopping experience?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Restock date for this laptop,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Can I email your support team?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Is there any offer for first time buyers?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+How do I cancel an order I just placed?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Request wall mount installation,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+What is the minimum amount for EMI?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+I would like to exchange this t-shirt for a medium,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+How can I pay for my order?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+The remote control is missing from the TV box,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Gift voucher terms and conditions,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+How to get a duplicate bill?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+How do I download my invoice?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+How can I make a new user account?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Farewell,goodbye,Thank you for visiting. Have a great day!
+Is physical damage covered under warranty?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Payment is not going through,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Checkout is showing a payment error,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Unable to sign in with my mobile number,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+"That is all, goodbye",goodbye,Thank you for visiting. Have a great day!
+"Package only had the cable, no adapter",missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+My transaction is showing pending,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Have a great evening,goodbye,Thank you for visiting. Have a great day!
+"I cancelled my order, when will I get my refund?",refund_status,You can check your refund status in the My Orders section.
+How to book an electronics repair?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+How many SuperCoins do I need for Plus?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+How do I choose my payment option at checkout?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Can I sign up using my phone number?,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Can I get a discount on electronics?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Someone else may have accessed my account,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Where is the GST number on my bill?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Send a replacement for the wrong product delivered,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Where do I ask for a replacement?,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Book an installation engineer,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Can I chat with a live agent?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+How do I submit feedback?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Submit feedback for customer support,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Do you deliver to other countries?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Send a birthday gift voucher to a friend,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Send me the purchase receipt,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Is there a 1 year warranty on this item?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Thanks buddy,thank_you,You're welcome! Is there anything else I can help you with?
+Charger is missing from the phone box,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Are more units coming soon?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Explain Flipkart Plus rewards program,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Provide tax bill for my phone,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+"The item looks different from the picture, I want to return it",product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Please help me recover my account,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Amount deducted from my account but no confirmation,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+How do I exchange a wrong item?,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Tell me the tracking details for my order,order_tracking,You can check your order status in the My Orders section.
+Payment declined by my bank,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Check my Flipkart Pay Later limit,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Invoice amount does not match,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+How many gift cards can I use in one order?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+"Product is not working, I need to return it",product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+How do I update my saved address in my account?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Do I need the invoice for warranty?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Check my Flipkart Plus expiry date,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+Can I change my delivery address?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Where to post my feedback?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Feedback submission help,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+How to print my Flipkart bill?,invoice_and_gst,You can download your PDF invoice or GST tax bill anytime from 'My Orders' > select your order > 'Download Invoice'.
+Can I reschedule my delivery?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Good afternoon,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+How do I check my SuperCoins balance?,membership_loyalty,"Flipkart Plus members enjoy free delivery, early sale access, and extra SuperCoins. Check your Plus status and SuperCoins in the 'SuperCoin Zone'."
+"I don't like the product, how do I return it?",product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+"My refrigerator stopped cooling, send a technician",service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+You sent me the wrong size,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+"What happened to my order, no updates since morning",order_tracking,You can check your order status in the My Orders section.
+Can I see the live location of my parcel?,order_tracking,You can check your order status in the My Orders section.
+When will my order be delivered?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Has my refund been processed?,refund_status,You can check your refund status in the My Orders section.
+I want to track my order,order_tracking,You can check your order status in the My Orders section.
+Flipkart Pay Later repayment options,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+How do I delete my account?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Handle of the suitcase was broken when delivered,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+I want to leave a review,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+How do I escalate my issue?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Technician repair appointment,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+How can I review a seller?,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Product is defective and physically broken,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Why is my refund delayed?,refund_status,You can check your refund status in the My Orders section.
+Can you help me cancel the order I made today?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Warranty replacement request,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Where is my refund?,refund_status,You can check your refund status in the My Orders section.
+Will you restock this limited edition?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Report a missing item in my delivery,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+What is the process to cancel an order?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+"Hello, is anyone there?",greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Payment keeps failing every time I try,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+Has my order left the warehouse?,order_tracking,You can check your order status in the My Orders section.
+My ceramic mug arrived in pieces,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Share feedback about my order,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Can I pay at the time of delivery?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+Will the delivery person call me before arriving?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Please cancel my purchase,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Cheers for the help,thank_you,You're welcome! Is there anything else I can help you with?
+What are the customer service working hours?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Do you have any discount coupons?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+How to register my product for warranty?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Does this item come with brand warranty?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+"Item shows coming soon, when does it launch?",product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+Can I combine two coupons?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+How many days will delivery take?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+I could not complete the payment,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+How do I pay my Pay Later bill?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Book a technician for repair,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+The product is physically damaged,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+I want to swap my shoes for a bigger pair,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+How many months tenure options for EMI?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+I would like to provide feedback,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Hello,greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+How do I buy a Flipkart e-gift card?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Pay Later due date and late fee,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+I received a defective product,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Are there any delivery charges?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+"I placed an order yesterday, how can I see its progress?",order_tracking,You can check your order status in the My Orders section.
+Someone else's order came in my package,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+I need a product demo for my washing machine,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+Where can I check my warranty card?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Sign up process please,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+Where do I request a return?,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+"Awesome, thanks",thank_you,You're welcome! Is there anything else I can help you with?
+Pay Later KYC verification help,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+"Perfect, thanks for that",thank_you,You're welcome! Is there anything else I can help you with?
+"I cannot sign up, it says the number is already registered",account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+"Hi, can you help me?",greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+Until next time,goodbye,Thank you for visiting. Have a great day!
+How do I redeem a gift card?,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+Leave a comment about your service,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+Are there any clearance sale items?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Charged twice for one order,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+How many pieces are left in stock?,product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+My watch glass is broken on arrival,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+"Not deliverable to my pincode, why?",product_availability,"If an item is out of stock, click 'Notify Me' on the product page to get an alert as soon as it is back in stock."
+The box arrived empty,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+How to change my login password?,account_issues,"Please try the 'Forgot Password' option on the login page, or visit Account Settings to update your details."
+Can I use EMI on multiple items in cart?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Why did my EMI get converted to regular interest?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Do you take wallet payments?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+My package arrived broken,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+I got a completely different item,missing_or_wrong_item,"Sorry for the mix-up! Open 'My Orders', select 'Return/Replace', and choose 'Wrong item delivered' or 'Missing item' with a photo."
+Is it possible to cancel an order after payment?,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Where is my digital warranty certificate?,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Can I foreclose my EMI early?,emi_and_pay_later,No-Cost EMI is available on eligible credit/debit cards and Bajaj Finserv. You can check your Flipkart Pay Later limit in the 'Account' section.
+Is there a sale this week?,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+"Hello, are you there?",greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+I have to go now,goodbye,Thank you for visiting. Have a great day!
+"My smartwatch died after 3 months, claim warranty",warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+Why did my payment fail?,payment_failure,"We're sorry for the trouble. If money was deducted, please check with your bank or payment provider, and check My Orders to see whether your order was placed."
+How can I contact customer care?,customer_support,You can reach our support team through the Help Centre in the app or on the website.
+Is pay later available?,payment_methods,The available payment options are shown at checkout. Please select the one that suits you there.
+I want to rate this chatbot,feedback,"We value your feedback! You can share your rating and comments in the 'My Orders' section for a product, or tell us about your experience here."
+How much does a repair service cost?,service_and_repair,You can book a repair or locate an authorized service center from the 'My Orders' > 'Need Help' > 'Service & Repair' section.
+Outer packaging was open and item is bent,damaged_product,"We are sorry your item arrived damaged. Please go to 'My Orders', select the item, and upload photos to request an instant replacement or refund."
+Thank you very much,thank_you,You're welcome! Is there anything else I can help you with?
+Catch you later,goodbye,Thank you for visiting. Have a great day!
+Check my refund status,refund_status,You can check your refund status in the My Orders section.
+"The watch stopped working after a day, I want to return it",product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+I need help logging into Flipkart,login_signup,"To log in or sign up, click 'Login' at the top-right corner of the Flipkart website or app and enter your mobile number or email ID to verify with an OTP."
+I got a wrong item and want to return it,product_return,Please visit My Orders and check whether your product is eligible for a return or replacement.
+Warranty coverage details please,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+I really appreciate your help,thank_you,You're welcome! Is there anything else I can help you with?
+Is free delivery available for my order?,delivery_enquiry,Delivery dates and availability are shown on the product page and in the My Orders section. You can enter your pincode to check delivery to your area.
+Manufacturer warranty support,warranty_claim,"To claim warranty, keep your Flipkart invoice ready and visit the brand's authorized service center or raise a claim under 'My Orders'."
+"The screen has a crack, please give me a new one",product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Gift card balance enquiry,gift_cards_and_wallet,"To redeem a Flipkart Gift Card, go to 'My Account' > 'Flipkart Gift Cards' and enter the 16-digit card number and PIN."
+"Hi, how are you?",greeting,Hello! Welcome to Flipkart Customer Support. How can I help you today?
+I found it cheaper elsewhere so cancel my order,order_cancellation,You can cancel eligible orders from the My Orders section. Please check whether your order is still eligible for cancellation.
+Replace my broken product,product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
+Show me the best deals,offers_discounts,Current offers and coupons are displayed on the product pages and during checkout. Please check there for the latest deals.
+Who will install my split AC?,installation_and_demo,Installation and demo are scheduled automatically after delivery. You can view or reschedule the technician visit in 'My Orders'.
+"The phone I received is faulty, please replace it",product_replacement,Please visit My Orders and check whether your product is eligible for a replacement or exchange.
